@@ -96,7 +96,8 @@ class Unit:
 
     @property
     def price_per_sqft(self) -> float:
-        if self.area and self.price:
+        # Guard against bad data (some units have area=1 or similar bogus values)
+        if self.area and self.area >= 100 and self.price:
             return round(self.price / self.area, 2)
         return 0.0
 
