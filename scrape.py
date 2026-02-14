@@ -42,6 +42,11 @@ PROPERTIES = {
         "website": "https://onelakesedge.com/floorplans/",
         "embed_id": "9zw4z63lv87",
     },
+    "Millennium River Oaks": {
+        "sightmap_api": "https://sightmap.com/app/api/v1/8epmlz40v6d/sightmaps/84656",
+        "website": "https://millenniumriveroaks.com/floorplans/",
+        "embed_id": "x1p8842kpd6",
+    },
 }
 
 HEADERS = {
